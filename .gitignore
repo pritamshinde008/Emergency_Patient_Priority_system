@@ -1,0 +1,5 @@
+emergency
+test_emergency
+*.o
+*.exe
+*.out

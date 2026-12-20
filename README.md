@@ -35,7 +35,6 @@ The test suite contains 14 cases covering priority assignment, validation, regis
 - Severity 4-7: Serious
 - Severity 1-3: Minor
 
-This is an academic demonstration only. Real triage decisions must be made by qualified medical professionals.
 =======
 # Emergency_Patient_Priority_system
 >>>>>>> f63639334fd7fbf00c37da065ef4c60d4ea583f6
